@@ -1,0 +1,22 @@
+class c1{
+int t;
+};
+class c2{
+c1 c_1;
+};
+// Существование метода и совпадение аргументов (Сигнатура вызова)
+void func_for_call(int a, int b) {}
+
+void test_call_signature() {
+    c2 c;
+    c.c_1.t = 9; // компилятор не видит 
+    int d;
+    int f = d + 3;
+    {
+        int ff = 5;   {int fff = ff;}
+    }
+    //ff = 9;
+    //func_for_call(1, d + 2);
+
+    //func_for_call(1, 2, 3, 4); 
+}
